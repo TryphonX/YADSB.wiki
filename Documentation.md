@@ -1,6 +1,6 @@
 # Commands
 
->__Note:__ Commands don't have prefix in dms.
+>__Note:__ Commands don't have the prefix in DMs.
 
 ### Contents
 - [commandHandler#ping](#commandHandler#ping)
